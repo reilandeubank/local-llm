@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Stop the background model server started by `oc`.
+pkill -x llama-server && echo "stopped llama-server" || echo "llama-server not running"
